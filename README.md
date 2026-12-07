@@ -7,3 +7,7 @@ pip install -r requirements.txt
 
 uvicorn server:app --host 0.0.0.0 --port 8070 --reload
 ```
+
+## Autores
+| <sub>ESCOBEDO PUMACAYO, PIER JONATHAN</sub> | <sub>HUAMÁN MORIANO, ERICK OLIVER</sub> | <sub>JOSÉ HUGO SARAVIA CHÁVEZ</sub> |
+| :---: | :---: | :---: |
